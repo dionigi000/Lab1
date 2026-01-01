@@ -1,0 +1,29 @@
+{
+  "name": "lab1",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/dionigi000/Lab1#readme",
+  "bugs": {
+    "url": "https://github.com/dionigi000/Lab1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dionigi000/Lab1.git"
+  },
+  "license": "ISC",
+  "author": "Yakym Denis",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "7.1.4"
+  }
+}
